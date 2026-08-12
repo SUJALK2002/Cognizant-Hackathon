@@ -1,0 +1,9 @@
+streamlit
+groq
+pydantic
+pandas
+python-dotenv
+bcrypt
+faiss-cpu
+sentence-transformers
+numpy
